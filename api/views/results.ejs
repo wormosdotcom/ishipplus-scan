@@ -1,0 +1,25 @@
+<%- include('partials/header', {title}) %>
+<div class="card">
+  <h3>Summary</h3>
+<p>Total: <strong><%= cmp.summary.total %></strong> |
+   Duplicates (Matches): <strong><%= cmp.summary.matched %></strong> |
+   Only in Report A: <strong><%= cmp.summary.uniqueA %></strong> |
+   Only in Report B: <strong><%= cmp.summary.uniqueB %></strong></p>
+</div>
+<div class="card">
+  <h3>Table View</h3>
+  <table class="table">
+    <thead><tr><th>Filename / URL</th><th>Status</th><th>Similarity</th><th>Source</th></tr></thead>
+    <tbody>
+      <% cmp.items.forEach(i => { %>
+        <tr>
+          <td><%= i.filename %></td>
+          <td><span class="badge <%= i.matchStatus==='MATCH'?'ok':'warn' %>"><%= i.matchStatus %></span></td>
+          <td><%= i.similarity %>%</td>
+          <td><%= i.source %></td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</div>
+<%- include('partials/footer') %>

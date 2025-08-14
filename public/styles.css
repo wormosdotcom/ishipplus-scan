@@ -1,0 +1,16 @@
+body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:#061626;color:#e6f2ff}
+.container{max-width:960px;margin:0 auto;padding:24px}
+.nav{display:flex;justify-content:space-between;align-items:center;margin:8px 0}
+a{color:#e6f2ff;text-decoration:none}
+.card{background:#0d2238;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:18px;margin:10px 0}
+.button{background:#2fa4ff;color:#02121f;border:none;border-radius:12px;padding:10px 16px;font-weight:600}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{border-bottom:1px solid rgba(255,255,255,.08);padding:8px;text-align:left}
+.badge{padding:3px 8px;border-radius:999px;background:#14314d}
+.badge.ok{background:#0e3f2c;color:#c8ffdf}
+.badge.warn{background:#3b1f1f;color:#ffd6d6}
+.table { table-layout: fixed; }
+.table th, .table td { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ellipsis { display:block; overflow:hidden; text-overflow:ellipsis; }
+.btn-sm { padding:6px 10px; font-size:12px; border-radius:10px; background:#2fa4ff; color:#02121f; text-decoration:none; }
+.t-right { text-align:right; }

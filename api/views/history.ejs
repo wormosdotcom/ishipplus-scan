@@ -1,0 +1,31 @@
+<%- include('partials/header', {title}) %>
+<div class="card">
+  <h3>History</h3>
+  <table class="table">
+    <colgroup>
+      <col style="width: 180px" />
+      <col />
+      <col style="width: 100px" />
+      <col style="width: 110px" />
+    </colgroup>
+    <thead>
+      <tr>
+        <th>Created</th>
+        <th>Files</th>
+        <th class="t-right">Matched</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      <% list.forEach(c => { %>
+        <tr>
+          <td><%= new Date(c.createdAt).toLocaleString() %></td>
+          <td><span class="ellipsis"><%= c.files.A %> vs <%= c.files.B %></span></td>
+          <td class="t-right"><%= c.summary.matched %></td>
+          <td class="t-right"><a class="btn-sm" href="/results/<%= c.id %>">Results</a></td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+</div>
+<%- include('partials/footer') %>

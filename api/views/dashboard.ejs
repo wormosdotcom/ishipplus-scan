@@ -1,0 +1,11 @@
+<%- include('partials/header', {title}) %>
+<div class="card">
+  <h3>Upload your Excel files</h3>
+  <form method="post" action="/compare" enctype="multipart/form-data">
+    <p>File A: <input type="file" name="fileA" accept=".xlsx,.xls" required></p>
+    <p>File B: <input type="file" name="fileB" accept=".xlsx,.xls" required></p>
+    <button class="button" type="submit">Run Comparison</button>
+  </form>
+  <p style="opacity:.7">Hint: use the sample files in the samples folder.</p>
+</div>
+<%- include('partials/footer') %>

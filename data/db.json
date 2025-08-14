@@ -1,0 +1,2532 @@
+{
+  "comps": [
+    {
+      "id": "vgO5dw9bHiRooJ4J_4fQw",
+      "createdAt": "2025-08-14T15:09:37.897Z",
+      "files": {
+        "A": "File A - A10 B1.xlsx",
+        "B": "File B - 12B A1.xlsx"
+      },
+      "items": [
+        {
+          "source": "A",
+          "filename": "image10.png",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image11.png",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image11.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image13.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image10.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image14.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        }
+      ],
+      "summary": {
+        "total": 24,
+        "matched": 2,
+        "uniqueA": 9,
+        "uniqueB": 13
+      }
+    },
+    {
+      "id": "adN-omgFmFQ33p_CQ1Jlu",
+      "createdAt": "2025-08-14T15:07:23.914Z",
+      "files": {
+        "A": "File A - A10 B1.xlsx",
+        "B": "File B - 12B A1.xlsx"
+      },
+      "items": [
+        {
+          "source": "A",
+          "filename": "image10.png",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image11.png",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image11.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image13.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image10.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image14.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        }
+      ],
+      "summary": {
+        "total": 24,
+        "matched": 2,
+        "uniqueA": 9,
+        "uniqueB": 13
+      }
+    },
+    {
+      "id": "iiU3nLjS9Sp-P00Oiv9vN",
+      "createdAt": "2025-08-14T15:05:46.540Z",
+      "files": {
+        "A": "File B - 12B A1.xlsx",
+        "B": "File A - A10 B1.xlsx"
+      },
+      "items": [
+        {
+          "source": "A",
+          "filename": "image12.png",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image11.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image13.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image15.png",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image10.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image14.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        }
+      ],
+      "summary": {
+        "total": 24,
+        "matched": 2,
+        "uniqueA": 13,
+        "uniqueB": 9
+      }
+    },
+    {
+      "id": "CgdntR5dRXPKxEQq8mFrB",
+      "createdAt": "2025-08-14T14:54:21.592Z",
+      "files": {
+        "A": "File B - 12B A1.xlsx",
+        "B": "File B - 12B A1.xlsx"
+      },
+      "items": [
+        {
+          "source": "A",
+          "filename": "image11.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image1.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image6.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image4.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image12.png",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image2.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image7.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image9.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image13.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image5.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image15.png",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image3.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image10.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image8.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image14.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        }
+      ],
+      "summary": {
+        "total": 15,
+        "matched": 15,
+        "uniqueA": 0,
+        "uniqueB": 0
+      }
+    },
+    {
+      "id": "6OijxuJ9Xqy6WqAEHFkIL",
+      "createdAt": "2025-08-14T14:51:05.369Z",
+      "files": {
+        "A": "File B - 12B A1.xlsx",
+        "B": "File A - A10 B1.xlsx"
+      },
+      "items": [
+        {
+          "source": "A",
+          "filename": "image12.png",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image11.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image13.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image15.png",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image10.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image14.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        }
+      ],
+      "summary": {
+        "total": 24,
+        "matched": 2,
+        "uniqueA": 13,
+        "uniqueB": 9
+      }
+    },
+    {
+      "id": "E3UqbPTI8FgFnzBX1u_et",
+      "createdAt": "2025-08-14T14:49:01.539Z",
+      "files": {
+        "A": "File A - A10 B1.xlsx",
+        "B": "File B - 12B A1.xlsx"
+      },
+      "items": [
+        {
+          "source": "A",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image10.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image11.png",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image11.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image13.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image12.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image8.png",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image10.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image14.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        }
+      ],
+      "summary": {
+        "total": 25,
+        "matched": 1,
+        "uniqueA": 10,
+        "uniqueB": 14
+      }
+    },
+    {
+      "id": "pj9Q4pg9OyVeMNmISgkNz",
+      "createdAt": "2025-08-14T14:47:20.262Z",
+      "files": {
+        "A": "File B - 12B A1.xlsx",
+        "B": "File A - A10 B1.xlsx"
+      },
+      "items": [
+        {
+          "source": "A",
+          "filename": "image11.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image14.png",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image13.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image12.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image10.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image11.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        }
+      ],
+      "summary": {
+        "total": 24,
+        "matched": 1,
+        "uniqueA": 13,
+        "uniqueB": 10
+      }
+    },
+    {
+      "id": "cqELl-lqZf_tJ8qs6vFv-",
+      "createdAt": "2025-08-14T14:32:16.821Z",
+      "files": {
+        "A": "File B - 12B A1.xlsx",
+        "B": "File A - A10 B1.xlsx"
+      },
+      "items": [
+        {
+          "source": "A",
+          "filename": "image11.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image14.png",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image13.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image12.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image10.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image10.png",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image11.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        }
+      ],
+      "summary": {
+        "total": 25,
+        "matched": 0,
+        "uniqueA": 14,
+        "uniqueB": 11
+      }
+    },
+    {
+      "id": "WlQNbhGMCDsiBqJ1D0r4x",
+      "createdAt": "2025-08-14T14:31:20.386Z",
+      "files": {
+        "A": "File A - A10 B1.xlsx",
+        "B": "File B - 12B A1.xlsx"
+      },
+      "items": [],
+      "summary": {
+        "total": 0,
+        "matched": 0,
+        "uniqueA": 0,
+        "uniqueB": 0
+      }
+    },
+    {
+      "id": "Hx3MS8Nk8vAgzBpnT66SS",
+      "createdAt": "2025-08-14T14:22:27.446Z",
+      "files": {
+        "A": "File A - A10 B1.xlsx",
+        "B": "File B - 12B A1.xlsx"
+      },
+      "items": [
+        {
+          "source": "A",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image10.png",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image11.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image11.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image1.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image6.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image14.png",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image4.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image2.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image7.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image9.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image13.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image5.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image12.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image3.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image10.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "image8.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        }
+      ],
+      "summary": {
+        "total": 25,
+        "matched": 0,
+        "uniqueA": 11,
+        "uniqueB": 14
+      }
+    },
+    {
+      "id": "eK6NhMpJxmPITqgjxDDdi",
+      "createdAt": "2025-08-14T14:10:16.937Z",
+      "files": {
+        "A": "Vessel Condition Monitoring (LADY BELLAMELIA) (1).xlsx",
+        "B": "Vessel Condition Monitoring (LADY BELLAMELIA).xlsx"
+      },
+      "items": [
+        {
+          "source": "A",
+          "filename": "1_9117253740541.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "2_9117253740542.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "3_9117253740543.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "4_9117253740554.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "5_9117253740555.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "6_9117253740556.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "7_9117253740557.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "8_9117253740558.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "9_9117253740559.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "10_91172537405510.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "11_91172537405611.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "12_91172537405612.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "13_91172537405613.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "16_91172537405614.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "17_91172537405615.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "18_91172537405616.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "19_91172537405617.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "20_91172537405718.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "21_91172537405719.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "22_91172537405720.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "23_91172537405721.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "24_91172537405722.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "25_91172537405723.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "26_91172537405724.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "27_91172537405825.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "28_91172537405826.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "29_91172537405827.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "30_91172537405828.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "31_91172537405829.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "32_91172537405930.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "33_91172537405931.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "34_91172537405932.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "35_91172537405933.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "36_91172537405934.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "37_91172537405935.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "38_91172537405936.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "39_91172537405937.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "40_91172537405938.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "41_91172537406039.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "42_91172537406040.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "43_91172537406041.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "44_91172537406042.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "45_91172537406043.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "46_91172537406044.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "47_91172537406045.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "48_91172537406146.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "49_91172537406147.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "50_91172537406148.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "51_91172537406149.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "52_91172537406250.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "53_91172537406251.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "54_91172537406252.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "55_91172537406253.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "56_91172537406254.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "57_91172537406255.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "58_91172537406356.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "59_91172537406357.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "60_91172537406358.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "1_9117094705641.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "2_9117094705652.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "3_9117094705653.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "4_9117094705654.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "5_9117093885305.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "6_9117093885306.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "7_9117093885307.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "8_9117094705658.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "9_9117094705659.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "10_91170947056510.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "11_91170955621811.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "12_91170938853012.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "13_91170938853013.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "16_91170938853014.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "17_91170938853015.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "18_91170938853116.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "19_91170938853117.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "20_91170938853118.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "21_91170938853119.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "22_91170938853120.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "23_91170938853121.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "24_91170938853122.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "25_91170938853123.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "26_91170938853124.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "27_91170938853125.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "28_91170938853226.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "29_91170938853227.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "30_91170955621828.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "31_91170955621929.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "32_91170955621930.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "33_91170955621931.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "34_91170955621932.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "35_91170955621933.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "36_91170955621934.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "37_91170955621935.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "38_91170955622036.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "59_91170955622157.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "40_91170955622038.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "41_91170938853239.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "42_91170955622040.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "43_91170938853241.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "45_91170955622043.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "46_91170938853244.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "47_91170947056545.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "48_91170938853246.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "49_91170938853247.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "50_91170938853348.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "51_91170955622049.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "52_91170938853350.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "53_91170955622051.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "54_91170955622152.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "55_91170955622153.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "56_91170955622154.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "57_91170955622155.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "58_91170955622156.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "B",
+          "filename": "60_91170955622258.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        }
+      ],
+      "summary": {
+        "total": 114,
+        "matched": 0,
+        "uniqueA": 58,
+        "uniqueB": 56
+      }
+    },
+    {
+      "id": "gkFczfmOIaMEp4qQqP1fY",
+      "createdAt": "2025-08-14T14:08:41.378Z",
+      "files": {
+        "A": "file1.xlsx",
+        "B": "file2.xlsx"
+      },
+      "items": [
+        {
+          "source": "A",
+          "filename": "1_9117094705641.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "2_9117094705652.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "3_9117094705653.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "4_9117094705654.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "5_9117093885305.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "6_9117093885306.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "7_9117093885307.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "8_9117094705658.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "9_9117094705659.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "10_91170947056510.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "11_91170955621811.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "12_91170938853012.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "13_91170938853013.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "16_91170938853014.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "17_91170938853015.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "18_91170938853116.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "19_91170938853117.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "20_91170938853118.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "21_91170938853119.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "22_91170938853120.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "23_91170938853121.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "24_91170938853122.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "25_91170938853123.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "26_91170938853124.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "27_91170938853125.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "28_91170938853226.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "29_91170938853227.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "30_91170955621828.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "31_91170955621929.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "32_91170955621930.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "33_91170955621931.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "34_91170955621932.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "35_91170955621933.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "36_91170955621934.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "37_91170955621935.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "38_91170955622036.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "39_91170955622037.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "40_91170955622038.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "41_91170938853239.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "42_91170955622040.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "43_91170938853241.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "44_91170955622042.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "45_91170955622043.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "46_91170938853244.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "47_91170947056545.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "48_91170938853246.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "49_91170938853247.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "50_91170938853348.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "51_91170955622049.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "52_91170938853350.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "53_91170955622051.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "54_91170955622152.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "55_91170955622153.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "56_91170955622154.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "57_91170955622155.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "58_91170955622156.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        },
+        {
+          "source": "A",
+          "filename": "59_91170955622157.jpg",
+          "matchStatus": "UNIQUE",
+          "similarity": 0
+        },
+        {
+          "source": "A",
+          "filename": "60_91170955622258.jpg",
+          "matchStatus": "MATCH",
+          "similarity": 100
+        }
+      ],
+      "summary": {
+        "total": 58,
+        "matched": 56,
+        "uniqueA": 2,
+        "uniqueB": 0
+      }
+    },
+    {
+      "id": "V1vACS31VCIMgtW2tX8Q9",
+      "createdAt": "2025-08-14T14:05:18.830Z",
+      "files": {
+        "A": "file1.xlsx",
+        "B": "file2.xlsx"
+      },
+      "items": [],
+      "summary": {
+        "total": 0,
+        "matched": 0,
+        "uniqueA": 0,
+        "uniqueB": 0
+      }
+    },
+    {
+      "id": "45zlWCJw4PDQdqRquxO2j",
+      "createdAt": "2025-08-14T13:59:08.739Z",
+      "files": {
+        "A": "file1.xlsx",
+        "B": "file2.xlsx"
+      },
+      "items": [],
+      "summary": {
+        "total": 0,
+        "matched": 0,
+        "uniqueA": 0,
+        "uniqueB": 0
+      }
+    },
+    {
+      "id": "deqTOt3DmtGTPw6tN-0Eo",
+      "createdAt": "2025-08-14T13:58:22.588Z",
+      "files": {
+        "A": "Vessel Condition Monitoring (LADY BELLAMELIA).xlsx",
+        "B": "Vessel Condition Monitoring (LADY BELLAMELIA) (1).xlsx"
+      },
+      "items": [],
+      "summary": {
+        "total": 0,
+        "matched": 0,
+        "uniqueA": 0,
+        "uniqueB": 0
+      }
+    }
+  ]
+}
