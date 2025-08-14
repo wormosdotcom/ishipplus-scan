@@ -11,9 +11,10 @@ const imghash = require('imghash');
 const app = express();
 
 // views + static
+const ROOT = process.cwd();
 app.set('view engine', 'ejs');
-app.set('views', path.join(__dirname, 'views'));       // <— views will live in api/views
-app.use('/public', express.static(path.join(__dirname, '..', 'public'))); // keep /public at project root
+app.set('views', require('path').join(ROOT, 'api', 'views'));
+app.use('/public', express.static(require('path').join(ROOT, 'public')));
 
 // In-memory history (resets on redeploy — OK for MVP on Vercel)
 const comps = [];
